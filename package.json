@@ -1,0 +1,21 @@
+{
+  "name": "jwt-inspect-lite",
+  "version": "0.1.0",
+  "description": "Decode JWTs locally and inspect claims, expiry, and common safety warnings.",
+  "type": "module",
+  "bin": {
+    "jwt-inspect-lite": "bin/jwt-inspect-lite.js",
+    "jwt-inspect": "bin/jwt-inspect-lite.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/jwt-inspect-lite.js --help && node bin/jwt-inspect-lite.js --file examples/sample.jwt && node bin/jwt-inspect-lite.js --file examples/sample.jwt --format json > /tmp/jwt-inspect-lite.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/jwt-inspect-lite.json','utf8'))\""
+  },
+  "keywords": ["jwt", "json-web-token", "decode", "claims", "cli", "developer-tools", "security"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/jwt-inspect-lite.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/jwt-inspect-lite/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/jwt-inspect-lite#readme"
+}

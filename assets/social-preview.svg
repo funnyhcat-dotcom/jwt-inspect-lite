@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#111827"/>
+  <rect x="84" y="84" width="1032" height="462" rx="34" fill="#1f2937" stroke="#374151" stroke-width="4"/>
+  <text x="126" y="208" fill="#f9fafb" font-family="Arial, sans-serif" font-size="78" font-weight="700">jwt-inspect-lite</text>
+  <text x="126" y="304" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="40">Decode JWT claims locally and safely</text>
+  <text x="126" y="414" fill="#d1d5db" font-family="monospace" font-size="34">npx jwt-inspect-lite --file token.txt</text>
+  <text x="126" y="486" fill="#94a3b8" font-family="monospace" font-size="28">exp · nbf · iat · alg · warnings</text>
+</svg>
